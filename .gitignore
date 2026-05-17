@@ -1,0 +1,13 @@
+# Pipeline repo
+.DS_Store
+*.swp
+*.swo
+config/local_config.yaml
+results/
+env/brd_pipeline.yaml
+*.log
+*.html
+.Rproj.user
+.Rhistory
+.RData
+.Rapp.history

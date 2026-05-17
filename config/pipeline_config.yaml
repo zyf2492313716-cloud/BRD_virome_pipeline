@@ -1,0 +1,31 @@
+# BRD Virome Pipeline Configuration
+# Copy to local_config.yaml and edit paths for your system
+
+# Directories
+DATA_DIR: /path/to/raw_fastq
+REF_DIR: /path/to/references
+OUTPUT_DIR: results
+
+# Reference paths
+BOWTIE2_INDEX: ${REF_DIR}/ARS-UCD1.3/bt2_index
+KRAKEN2_BACTERIA_DB: ${REF_DIR}/kraken2/pluspf16
+KRAKEN2_VIRUS_DB: ${REF_DIR}/kraken2/viral_refseq_2025
+
+# Samples
+SAMPLES:
+  - PRJNA845803
+  - PRJNAXXXXXX
+
+# Compute resources
+THREADS: 16
+MEM_GB: 64
+
+# Pipeline parameters
+FASTP_MIN_QUAL: 20
+FASTP_MIN_LENGTH: 50
+BRACKEN_READ_LENGTH: 150
+SPADES_MEM_GB: 32
+SPARCC_BOOTSTRAPS: 100
+DESEQ2_ALPHA: 0.05
+MAASLIN2_ALPHA: 0.05
+SPIEC_EASI_N_REPS: 50
